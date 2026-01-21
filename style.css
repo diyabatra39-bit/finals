@@ -1,0 +1,30 @@
+*{padding: 0px;
+margin: 0px;
+}
+
+#i2 {
+    background-color: orange;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    font-family: broadway;
+}
+
+.i3 {
+    background-color: coral;
+    width: 33.33%;
+    float: left;
+    height: 200px;
+    text-align: center;
+    font-family: "Comic Sans MS";
+}
+
+.i4 {
+    background-color: Moccasin;
+    height: 50px;
+    width: 100%;
+    float: left;
+    text-align: center;
+}
+
+.i4
